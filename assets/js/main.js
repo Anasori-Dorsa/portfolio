@@ -2,21 +2,14 @@
   "use strict";
 
   var header = document.querySelector(".site-header");
-  var hero = document.querySelector(".hero");
 
-  // ---- Header background + logo color swap on scroll ----
+  // ---- Header background on scroll (logo stays gold always) ----
   function onScroll() {
     var y = window.scrollY || window.pageYOffset;
     if (y > 40) {
       header.classList.add("scrolled");
     } else {
       header.classList.remove("scrolled");
-    }
-    var heroHeight = hero ? hero.offsetHeight : 600;
-    if (y > heroHeight * 0.65) {
-      header.classList.add("logo-gold");
-    } else {
-      header.classList.remove("logo-gold");
     }
   }
   window.addEventListener("scroll", onScroll, { passive: true });
