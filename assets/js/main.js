@@ -2,14 +2,18 @@
   "use strict";
 
   var header = document.querySelector(".site-header");
+  var headerLogo = document.querySelector(".brand .logo-swap");
 
-  // ---- Header background on scroll (logo stays gold always) ----
+  // ---- Header background on scroll + logo spins with scroll position ----
   function onScroll() {
     var y = window.scrollY || window.pageYOffset;
     if (y > 40) {
       header.classList.add("scrolled");
     } else {
       header.classList.remove("scrolled");
+    }
+    if (headerLogo) {
+      headerLogo.style.transform = "rotate(" + (y * 0.35) % 360 + "deg)";
     }
   }
   window.addEventListener("scroll", onScroll, { passive: true });
@@ -82,6 +86,29 @@
     langToggle.addEventListener("click", function () {
       var current = root.getAttribute("lang") === "fa" ? "fa" : "en";
       setLang(current === "fa" ? "en" : "fa");
+    });
+  }
+
+  // ---- Theme toggle (dark / light) ----
+  var themeToggle = document.querySelector(".theme-toggle");
+
+  function setTheme(theme) {
+    root.setAttribute("data-theme", theme);
+    try {
+      localStorage.setItem("dorsa-theme", theme);
+    } catch (e) {}
+  }
+
+  var savedTheme = "dark";
+  try {
+    savedTheme = localStorage.getItem("dorsa-theme") || "dark";
+  } catch (e) {}
+  setTheme(savedTheme);
+
+  if (themeToggle) {
+    themeToggle.addEventListener("click", function () {
+      var current = root.getAttribute("data-theme") === "light" ? "light" : "dark";
+      setTheme(current === "light" ? "dark" : "light");
     });
   }
 })();
