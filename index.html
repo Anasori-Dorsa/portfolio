@@ -6,20 +6,17 @@
 <title>Dorsa Anasori — Code, Curiosity &amp; Creative Technology</title>
 <meta name="description" content="Dorsa Anasori — Computer Science student at Ferdowsi University of Mashhad. AI-assisted web development, WordPress, and creative technology projects.">
 <link rel="icon" href="assets/images/logo.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&family=Vazirmatn:wght@500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
 
 <header class="site-header">
-  <div class="container">
+  <div class="header-inner">
     <a href="#home" class="brand">
       <span class="logo-swap">
-        <img class="navy" src="assets/images/logo-navy.png" alt="">
-        <img class="gold" src="assets/images/logo-gold.png" alt="">
+        <img class="navy" src="assets/images/logo-navy.png" alt="Dorsa Anasori">
+        <img class="gold" src="assets/images/logo-gold.png" alt="Dorsa Anasori">
       </span>
-      <span>Dorsa Anasori</span>
     </a>
     <nav class="main-nav">
       <ul>
@@ -31,12 +28,17 @@
         <li><a href="#achievements"><span data-lang-block="en">Achievements</span><span data-lang-block="fa">افتخارات</span></a></li>
         <li><a href="#contact"><span data-lang-block="en">Contact</span><span data-lang-block="fa">تماس</span></a></li>
       </ul>
-      <button class="lang-toggle" type="button">فارسی</button>
-      <button class="theme-toggle" type="button" aria-label="Toggle theme">
-        <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-        <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-      </button>
-      <button class="nav-toggle" aria-label="Menu">☰</button>
+      <div class="header-controls">
+        <button class="lang-toggle" type="button">
+          <span class="en-label">EN</span><span>/</span><span class="fa-label">فارسی</span>
+        </button>
+        <span class="control-divider"></span>
+        <button class="theme-toggle" type="button" aria-label="Toggle theme">
+          <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+          <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+        </button>
+        <button class="nav-toggle" aria-label="Menu">☰</button>
+      </div>
     </nav>
   </div>
 </header>
@@ -45,217 +47,215 @@
 
   <!-- HOME / HERO -->
   <section class="hero" id="home">
-    <div class="hero-mark">
-      <span class="logo-swap">
-        <img class="navy" src="assets/images/logo-navy.png" alt="">
-        <img class="gold" src="assets/images/logo-gold.png" alt="">
-      </span>
-    </div>
     <div class="container">
-      <div class="hero-kicker">
-        <span data-lang-block="en">PERSONAL PORTFOLIO / 2026</span>
-        <span data-lang-block="fa">پورتفولیوی شخصی / ۲۰۲۶</span>
-        <span class="dot"></span>
-        <span data-lang-block="en">Open to learning &amp; collaboration</span>
-        <span data-lang-block="fa">آماده یادگیری و همکاری</span>
+      <div class="hero-meta">
+        <span class="eyebrow"><span class="tiny-line"></span>
+          <span data-lang-block="en">PERSONAL PORTFOLIO</span><span data-lang-block="fa">پورتفولیوی شخصی</span>
+          <span class="meta-year">/ 2026</span>
+        </span>
+        <span class="availability"><span class="dot"></span>
+          <span data-lang-block="en">Open to learning &amp; collaboration</span>
+          <span data-lang-block="fa">آماده یادگیری و همکاری</span>
+        </span>
       </div>
 
-      <h1 data-lang-block="en">
-        <span>Curious mind.</span>
-        <span>Creative approach.</span>
-        <span class="accent">Meaningful things.</span>
-      </h1>
-      <h1 data-lang-block="fa">
-        <span>ذهنی کنجکاو.</span>
-        <span>رویکردی خلاقانه.</span>
-        <span class="accent">کارهایی با معنا.</span>
-      </h1>
-
-      <p class="hero-sub" data-lang-block="en">I’m Dorsa Anasori — a Computer Science student exploring the space between technology, problem-solving, and creative digital experiences.</p>
-      <p class="hero-sub" data-lang-block="fa">درسا عناصری هستم — دانشجوی کارشناسی علوم کامپیوتر دانشگاه فردوسی مشهد، علاقه‌مند به فضای میان فناوری، حل مسئله و تجربه‌های دیجیتال خلاقانه.</p>
-
-      <div class="hero-cta">
-        <a href="#projects" class="btn btn-primary">
-          <span data-lang-block="en">Explore my work</span>
-          <span data-lang-block="fa">پروژه‌هایم را ببینید</span>
-        </a>
-        <a href="#about" class="btn btn-ghost">
-          <span data-lang-block="en">A little about me</span>
-          <span data-lang-block="fa">کمی درباره من</span>
-        </a>
+      <div class="hero-composition">
+        <div class="hero-copy">
+          <h1 data-lang-block="en">
+            <span>Curious mind.</span>
+            <span>Creative approach.</span>
+            <span class="accent">Meaningful things.</span>
+          </h1>
+          <h1 data-lang-block="fa">
+            <span>ذهنی کنجکاو.</span>
+            <span>رویکردی خلاقانه.</span>
+            <span class="accent">ساختن چیزهای معنادار.</span>
+          </h1>
+          <p class="hero-sub" data-lang-block="en">I'm Dorsa Anasori — a Computer Science student exploring the space between technology, problem-solving, and creative digital experiences.</p>
+          <p class="hero-sub" data-lang-block="fa">درسا عناصری هستم؛ دانشجوی علوم کامپیوتر، در حال کشف میان فناوری، حل مسئله و تجربه‌های دیجیتال خلاقانه.</p>
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">
+              <span data-lang-block="en">Explore my work</span><span data-lang-block="fa">کاوش در پروژه‌ها</span>
+              <svg class="arrow" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M7 7h10v10"/></svg>
+            </a>
+            <a href="#about" class="btn btn-ghost">
+              <span data-lang-block="en">A little about me</span><span data-lang-block="fa">کمی درباره من</span>
+              <svg class="arrow" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="hero-art">
+          <div class="orbital-mark">
+            <div class="orbit-ring-group">
+              <div class="orbit orbit-one"></div>
+              <div class="orbit orbit-two"></div>
+              <div class="orbit orbit-three"></div>
+              <span class="orbit-point"></span>
+            </div>
+            <div class="orbit-core">
+              <span class="logo-swap">
+                <img class="navy" src="assets/images/logo-navy.png" alt="">
+                <img class="gold" src="assets/images/logo-gold.png" alt="">
+              </span>
+            </div>
+            <span class="orbit-caption" data-lang-block="en">THINK · CREATE · REPEAT</span>
+            <span class="orbit-caption" data-lang-block="fa">فکر کن · خلق کن · تکرار کن</span>
+            <span class="orbit-coordinate">36° N / 59° E</span>
+          </div>
+        </div>
       </div>
-    </div>
 
-    <div class="hero-footer">
-      <span class="scroll-cue">
-        <span data-lang-block="en">SCROLL TO EXPLORE</span>
-        <span data-lang-block="fa">برای مشاهده اسکرول کنید</span>
-      </span>
-      <span data-lang-block="en">DEVELOPER · CREATIVE THINKER · LIFELONG LEARNER — MASHHAD, IRAN</span>
-      <span data-lang-block="fa">توسعه‌دهنده · ذهن خلاق · یادگیرنده مادام‌العمر — مشهد، ایران</span>
+      <div class="hero-bottom">
+        <a href="#projects" class="scroll-link">
+          <span class="scroll-circle"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12l7 7 7-7"/></svg></span>
+          <span data-lang-block="en">SCROLL TO EXPLORE</span><span data-lang-block="fa">برای مشاهده اسکرول کنید</span>
+        </a>
+        <span><span data-lang-block="en">DEVELOPER · CREATIVE THINKER · LIFELONG LEARNER</span><span data-lang-block="fa">توسعه‌دهنده · ذهن خلاق · یادگیرنده مادام‌العمر</span></span>
+        <span class="location">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <span data-lang-block="en">BASED IN MASHHAD, IRAN</span><span data-lang-block="fa">مشهد، ایران</span>
+        </span>
+      </div>
     </div>
   </section>
 
   <!-- PROJECTS -->
   <section id="projects">
     <div class="container">
-      <div class="section-head reveal">
-        <div class="eyebrow">
-          <span data-lang-block="en">01 · A FEW THINGS I'VE BEEN BUILDING</span>
-          <span data-lang-block="fa">۰۱ · چند چیزی که ساخته‌ام</span>
+      <div class="section-heading reveal">
+        <div>
+          <div class="eyebrow"><span class="num">01</span><span data-lang-block="en">A FEW THINGS I'VE BEEN BUILDING</span><span data-lang-block="fa">چند چیزی که ساخته‌ام</span></div>
+          <h2><span data-lang-block="en">Selected <em>work.</em></span><span data-lang-block="fa">پروژه‌های <em>منتخب.</em></span></h2>
         </div>
-        <h2><span data-lang-block="en">Selected <em>work.</em></span><span data-lang-block="fa">پروژه‌های <em>منتخب.</em></span></h2>
-        <p class="lede" data-lang-block="en">Different disciplines. The same curiosity.</p>
-        <p class="lede" data-lang-block="fa">حوزه‌های متفاوت، کنجکاوی یکسان.</p>
+        <p><span data-lang-block="en">Different disciplines. The same curiosity.</span><span data-lang-block="fa">حوزه‌های متفاوت، کنجکاوی یکسان.</span></p>
       </div>
 
       <div class="projects-grid">
 
-        <!-- Beni Pett -->
-        <article class="project-card reveal">
-          <div class="project-media"><img src="assets/images/projects/beni-pett.jpg" alt="Beni Pett e-commerce homepage"></div>
-          <div class="project-body">
-            <span class="project-index">01 / E-COMMERCE · WEB DEVELOPMENT</span>
-            <h3>Beni Pett</h3>
-            <p data-lang-block="en">A thoughtful online shop for pets and their people — built on WordPress &amp; WooCommerce with a fully custom homepage.</p>
-            <p data-lang-block="fa">فروشگاه اینترنتی محصولات حیوانات خانگی — ساخته‌شده با وردپرس و ووکامرس، با صفحه اصلی کاملاً سفارشی.</p>
-            <div class="tag-row"><span class="tag">WordPress</span><span class="tag">WooCommerce</span><span class="tag">Elementor</span></div>
-            <a class="project-link" href="https://beni-pett.ir" target="_blank" rel="noopener">
-              <span data-lang-block="en">Visit site ←</span><span data-lang-block="fa">مشاهده سایت ←</span>
-            </a>
+        <a class="project-card reveal" href="https://beni-pett.ir" target="_blank" rel="noopener">
+          <div class="project-visual"><img src="assets/images/projects/beni-pett.jpg" alt="Beni Pett"></div>
+          <div class="project-info">
+            <div><span class="project-category">01 / <span data-lang-block="en">E-COMMERCE · WEB DEVELOPMENT</span><span data-lang-block="fa">فروشگاه اینترنتی · توسعه وب</span></span><h3>Beni Pett</h3></div>
+            <span class="project-arrow"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M7 7h10v10"/></svg></span>
           </div>
-        </article>
+          <p class="project-description" data-lang-block="en">A thoughtful digital home for pets and their people, built on WordPress &amp; WooCommerce.</p>
+          <p class="project-description" data-lang-block="fa">فروشگاه اینترنتی محصولات حیوانات خانگی، ساخته‌شده با وردپرس و ووکامرس.</p>
+          <div class="project-tags"><span>WordPress</span><span>WooCommerce</span><span>Elementor</span></div>
+        </a>
 
-        <!-- Pharmacy -->
-        <article class="project-card reveal">
-          <div class="project-media"><img src="assets/images/projects/pharmacy.jpg" alt="Pharmacy website dashboard and pages"></div>
-          <div class="project-body">
-            <span class="project-index">02 / WEB DEVELOPMENT · UI DESIGN</span>
-            <h3><span data-lang-block="en">Pharmacy</span><span data-lang-block="fa">سایت داروخانه</span></h3>
-            <p data-lang-block="en">A multi-page pharmacy website — inventory lookup, insurance partners, articles, and an admin dashboard.</p>
-            <p data-lang-block="fa">وب‌سایت چندصفحه‌ای داروخانه — استعلام موجودی دارو، بیمه‌های طرف قرارداد، مقالات و داشبورد مدیریتی.</p>
-            <div class="tag-row"><span class="tag">Web Design</span><span class="tag">Dashboard</span><span class="tag">AI Coding</span></div>
-            <a class="project-link" href="https://dr-anasori-pharmacy-u0ze.bolt.host" target="_blank" rel="noopener">
-              <span data-lang-block="en">Visit site ←</span><span data-lang-block="fa">مشاهده سایت ←</span>
-            </a>
+        <a class="project-card reveal" href="https://dr-anasori-pharmacy-u0ze.bolt.host" target="_blank" rel="noopener">
+          <div class="project-visual"><img src="assets/images/projects/pharmacy.jpg" alt="Pharmacy site"></div>
+          <div class="project-info">
+            <div><span class="project-category">02 / <span data-lang-block="en">WEB DEVELOPMENT · UI DESIGN</span><span data-lang-block="fa">توسعه وب · طراحی رابط</span></span><h3><span data-lang-block="en">Pharmacy</span><span data-lang-block="fa">داروخانه</span></h3></div>
+            <span class="project-arrow"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M7 7h10v10"/></svg></span>
           </div>
-        </article>
+          <p class="project-description" data-lang-block="en">A multi-page pharmacy site — inventory lookup, insurance partners, articles, and an admin dashboard.</p>
+          <p class="project-description" data-lang-block="fa">سایت چندصفحه‌ای داروخانه — استعلام موجودی، بیمه‌های طرف قرارداد، مقالات و داشبورد مدیریتی.</p>
+          <div class="project-tags"><span>Web Design</span><span>Dashboard</span><span>AI Coding</span></div>
+        </a>
 
-        <!-- Keyhan Sanat -->
-        <article class="project-card reveal">
-          <div class="project-media"><img src="assets/images/projects/keyhan-sanat.jpg" alt="Keyhan Sanat Andisheh cooler water pump product"></div>
-          <div class="project-body">
-            <span class="project-index">03 / PRODUCT SITE · WEB DEVELOPMENT</span>
-            <h3>Keyhan Sanat Andisheh</h3>
-            <p data-lang-block="en">A product showcase site for a power-free cooler water pump — presenting the product line to customers online.</p>
-            <p data-lang-block="fa">سایت معرفی محصول پمپ آب کولر بدون برق — معرفی آنلاین محصول به مشتریان.</p>
-            <div class="tag-row"><span class="tag">Web Design</span><span class="tag">Product Site</span></div>
-            <a class="project-link" href="https://keyhan-flow-tech.base44.app" target="_blank" rel="noopener">
-              <span data-lang-block="en">Visit site ←</span><span data-lang-block="fa">مشاهده سایت ←</span>
-            </a>
+        <a class="project-card reveal" href="https://keyhan-flow-tech.base44.app" target="_blank" rel="noopener">
+          <div class="project-visual"><img src="assets/images/projects/keyhan-sanat.jpg" alt="Keyhan Sanat Andisheh"></div>
+          <div class="project-info">
+            <div><span class="project-category">03 / <span data-lang-block="en">PRODUCT SITE · WEB DEVELOPMENT</span><span data-lang-block="fa">معرفی محصول · توسعه وب</span></span><h3>Keyhan Sanat Andisheh</h3></div>
+            <span class="project-arrow"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M7 7h10v10"/></svg></span>
           </div>
-        </article>
+          <p class="project-description" data-lang-block="en">A product showcase for a power-free cooler water pump.</p>
+          <p class="project-description" data-lang-block="fa">سایت معرفی محصول پمپ آب کولر بدون برق.</p>
+          <div class="project-tags"><span>Web Design</span><span>Product Site</span></div>
+        </a>
 
-        <!-- Golnice & Gol Maryam -->
-        <article class="project-card reveal">
-          <div class="project-media"><img src="assets/images/projects/golnice-golmaryam.jpg" alt="Floral content concept for Golnice and Gol Maryam"></div>
-          <div class="project-body">
-            <span class="project-index">04 / CREATIVE DIRECTION · DIGITAL CONTENT</span>
-            <h3><span data-lang-block="en">Golnice &amp; Gol Maryam</span><span data-lang-block="fa">گلنایس و گل مریم</span></h3>
-            <p data-lang-block="en">Short-form video content and visual concepts produced for two flower shops — turning everyday products into shareable moments.</p>
-            <p data-lang-block="fa">تولید محتوای ویدیویی کوتاه و ایده‌های بصری برای دو گل‌فروشی — تبدیل محصولات روزمره به محتوای قابل اشتراک‌گذاری.</p>
-            <div class="tag-row"><span class="tag">Content Creation</span><span class="tag">Video</span><span class="tag">AI</span></div>
-            <span class="project-link" style="opacity:.5">
-              <span data-lang-block="en">Archive coming soon</span>
-              <span data-lang-block="fa">آرشیو به‌زودی اضافه می‌شود</span>
-            </span>
+        <div class="project-card reveal">
+          <div class="project-visual"><img src="assets/images/projects/golnice-golmaryam.jpg" alt="Golnice and Gol Maryam"></div>
+          <div class="project-info">
+            <div><span class="project-category">04 / <span data-lang-block="en">CREATIVE DIRECTION · CONTENT</span><span data-lang-block="fa">کارگردانی خلاق · تولید محتوا</span></span><h3><span data-lang-block="en">Golnice &amp; Gol Maryam</span><span data-lang-block="fa">گلنایس و گل مریم</span></h3></div>
           </div>
-        </article>
+          <p class="project-description" data-lang-block="en">Short-form video content and visual concepts produced for two flower shops.</p>
+          <p class="project-description" data-lang-block="fa">تولید محتوای ویدیویی کوتاه و ایده‌های بصری برای دو گل‌فروشی.</p>
+          <div class="project-tags"><span>Content Creation</span><span>Video</span><span>AI</span></div>
+        </div>
 
-        <!-- Chess -->
-        <article class="project-card reveal">
-          <div class="project-media empty">
-            <span data-lang-block="en">Preview coming soon</span>
-            <span data-lang-block="fa">تصویر به‌زودی</span>
+        <div class="project-card reveal">
+          <div class="project-visual empty"><span data-lang-block="en">Preview coming soon</span><span data-lang-block="fa">تصویر به‌زودی</span></div>
+          <div class="project-info">
+            <div><span class="project-category">05 / <span data-lang-block="en">GAME DEVELOPMENT</span><span data-lang-block="fa">توسعه بازی</span></span><h3><span data-lang-block="en">Chess with a GUI</span><span data-lang-block="fa">شطرنج با رابط گرافیکی</span></h3></div>
           </div>
-          <div class="project-body">
-            <span class="project-index">05 / GAME DEVELOPMENT</span>
-            <h3><span data-lang-block="en">Chess with a GUI</span><span data-lang-block="fa">بازی شطرنج با رابط گرافیکی</span></h3>
-            <p data-lang-block="en">A two-player chess game with a graphical interface, written in C.</p>
-            <p data-lang-block="fa">پیاده‌سازی بازی شطرنج دونفره با رابط گرافیکی، به زبان C.</p>
-            <div class="tag-row"><span class="tag">C</span><span class="tag">GUI</span></div>
-          </div>
-        </article>
+          <p class="project-description" data-lang-block="en">A two-player chess game with a graphical interface, written in C.</p>
+          <p class="project-description" data-lang-block="fa">بازی شطرنج دونفره با رابط گرافیکی، به زبان C.</p>
+          <div class="project-tags"><span>C</span><span>GUI</span></div>
+        </div>
 
-        <!-- Telegram bots -->
-        <article class="project-card reveal">
-          <div class="project-media empty">● ● ●</div>
-          <div class="project-body">
-            <span class="project-index">06 / TELEGRAM BOTS · AUTOMATION</span>
-            <h3><span data-lang-block="en">Telegram Bots</span><span data-lang-block="fa">ربات‌های تلگرام</span></h3>
-            <p data-lang-block="en">A group-chat summarizer powered by the Gemini API, a Word-to-PDF converter, audio extraction from video, and a unit-converter bot.</p>
-            <p data-lang-block="fa">ربات خلاصه‌ساز گفت‌وگوی گروهی با Gemini API، ربات تبدیل Word به PDF، استخراج صدا از ویدیو، و ربات تبدیل واحد.</p>
-            <div class="tag-row"><span class="tag">Python</span><span class="tag">Telegram API</span><span class="tag">Gemini API</span></div>
+        <div class="project-card reveal">
+          <div class="project-visual empty">● ● ●</div>
+          <div class="project-info">
+            <div><span class="project-category">06 / <span data-lang-block="en">TELEGRAM BOTS · AUTOMATION</span><span data-lang-block="fa">ربات تلگرام · اتوماسیون</span></span><h3><span data-lang-block="en">Telegram Bots</span><span data-lang-block="fa">ربات‌های تلگرام</span></h3></div>
           </div>
-        </article>
+          <p class="project-description" data-lang-block="en">A group-chat summarizer with Gemini API, a Word-to-PDF bot, audio extraction, and a unit converter.</p>
+          <p class="project-description" data-lang-block="fa">ربات خلاصه‌ساز گفت‌وگوی گروهی با Gemini API، تبدیل Word به PDF، استخراج صدا، و تبدیل واحد.</p>
+          <div class="project-tags"><span>Python</span><span>Telegram API</span><span>Gemini</span></div>
+        </div>
 
-        <!-- Vocab Reminder -->
-        <article class="project-card reveal">
-          <div class="project-media empty">
-            <span data-lang-block="en">Preview coming soon</span>
-            <span data-lang-block="fa">تصویر به‌زودی</span>
+        <div class="project-card reveal">
+          <div class="project-visual empty"><span data-lang-block="en">Preview coming soon</span><span data-lang-block="fa">تصویر به‌زودی</span></div>
+          <div class="project-info">
+            <div><span class="project-category">07 / <span data-lang-block="en">MOBILE APP</span><span data-lang-block="fa">اپلیکیشن موبایل</span></span><h3>Vocab Reminder</h3></div>
           </div>
-          <div class="project-body">
-            <span class="project-index">07 / MOBILE APP</span>
-            <h3>Vocab Reminder</h3>
-            <p data-lang-block="en">An app for reviewing and remembering English vocabulary, built with Expo.</p>
-            <p data-lang-block="fa">اپلیکیشن یادآوری و یادگیری لغات انگلیسی، ساخته‌شده با Expo.</p>
-            <div class="tag-row"><span class="tag">React Native</span><span class="tag">Expo</span></div>
-          </div>
-        </article>
+          <p class="project-description" data-lang-block="en">An app for reviewing and remembering English vocabulary, built with Expo.</p>
+          <p class="project-description" data-lang-block="fa">اپلیکیشن یادآوری و یادگیری لغات انگلیسی، ساخته‌شده با Expo.</p>
+          <div class="project-tags"><span>React Native</span><span>Expo</span></div>
+        </div>
 
-        <!-- Calculators -->
-        <article class="project-card reveal">
-          <div class="project-media empty">01 / 02 / 03</div>
-          <div class="project-body">
-            <span class="project-index">08 / FOUNDATIONS</span>
-            <h3><span data-lang-block="en">Calculators</span><span data-lang-block="fa">ماشین‌حساب‌ها</span></h3>
-            <p data-lang-block="en">Simple calculator programs implemented three ways — in Python, C, and Java.</p>
-            <p data-lang-block="fa">پیاده‌سازی ماشین‌حساب ساده به سه زبان — Python، C و Java.</p>
-            <div class="tag-row"><span class="tag">Python</span><span class="tag">C</span><span class="tag">Java</span></div>
+        <div class="project-card reveal">
+          <div class="project-visual empty">01 / 02 / 03</div>
+          <div class="project-info">
+            <div><span class="project-category">08 / <span data-lang-block="en">FOUNDATIONS</span><span data-lang-block="fa">بنیادی</span></span><h3><span data-lang-block="en">Calculators</span><span data-lang-block="fa">ماشین‌حساب‌ها</span></h3></div>
           </div>
-        </article>
+          <p class="project-description" data-lang-block="en">Simple calculator programs implemented three ways — Python, C, and Java.</p>
+          <p class="project-description" data-lang-block="fa">پیاده‌سازی ماشین‌حساب ساده به سه زبان — Python، C و Java.</p>
+          <div class="project-tags"><span>Python</span><span>C</span><span>Java</span></div>
+        </div>
 
       </div>
     </div>
   </section>
 
   <!-- ABOUT -->
-  <section id="about">
+  <section id="about" class="about-section">
     <div class="container about-grid">
-      <span class="about-mark logo-swap reveal">
-        <img class="navy" src="assets/images/logo-navy.png" alt="">
-        <img class="gold" src="assets/images/logo-gold.png" alt="">
-      </span>
-      <div class="about-text reveal">
-        <div class="eyebrow">
-          <span data-lang-block="en">02 · THE PERSON BEHIND THE PROJECTS</span>
-          <span data-lang-block="fa">۰۲ · آدمی پشت این پروژه‌ها</span>
-        </div>
-        <h2><span data-lang-block="en">Logic meets <em>a little imagination.</em></span><span data-lang-block="fa">منطق در کنار <em>کمی تخیل.</em></span></h2>
-        <p data-lang-block="en">I'm a Computer Science student at Ferdowsi University of Mashhad, drawn to the intersection of analytical thinking and visual creativity — from untangling an algorithm to shaping a digital experience.</p>
-        <p data-lang-block="fa">دانشجوی کارشناسی علوم کامپیوتر دانشگاه فردوسی مشهد هستم و به نقطه تلاقی تفکر تحلیلی و خلاقیت بصری علاقه‌مندم — از حل یک الگوریتم تا طراحی یک تجربه دیجیتال.</p>
-        <p data-lang-block="en">Beyond code, I design visuals and short videos for small businesses, write AI prompts for image and video generation, and teach high-school math and physics.</p>
-        <p data-lang-block="fa">فراتر از کدنویسی، برای کسب‌وکارهای کوچک محتوای بصری و ویدیوهای کوتاه طراحی می‌کنم، پرامپت تولید تصویر و ویدیو می‌نویسم و ریاضی و فیزیک دبیرستان تدریس می‌کنم.</p>
-        <div class="about-stats">
-          <div class="stat">
-            <span class="label" data-lang-block="en">EDUCATION</span><span class="label" data-lang-block="fa">تحصیلات</span>
-            <span class="value">Ferdowsi University of Mashhad</span>
+      <div class="about-art reveal">
+        <span class="eyebrow"><span class="num">02</span> / <span data-lang-block="en">THE PERSON BEHIND THE PROJECTS</span><span data-lang-block="fa">آدمی پشت این پروژه‌ها</span></span>
+        <div class="orbital-mark compact">
+          <div class="orbit-ring-group">
+            <div class="orbit orbit-one"></div>
+            <div class="orbit orbit-two"></div>
+            <div class="orbit orbit-three"></div>
+            <span class="orbit-point"></span>
           </div>
-          <div class="stat">
-            <span class="label" data-lang-block="en">CURRENT FOCUS</span><span class="label" data-lang-block="fa">تمرکز فعلی</span>
-            <span class="value" data-lang-block="en">Full-stack &amp; AI-assisted development</span>
-            <span class="value" data-lang-block="fa">توسعه فول‌استک و کدنویسی هوش‌مصنوعی‌محور</span>
+          <div class="orbit-core">
+            <span class="logo-swap">
+              <img class="navy" src="assets/images/logo-navy.png" alt="">
+              <img class="gold" src="assets/images/logo-gold.png" alt="">
+            </span>
+          </div>
+        </div>
+        <span class="about-art-caption" dir="ltr">DA — EST. 2026</span>
+      </div>
+      <div class="about-copy reveal">
+        <h2><span data-lang-block="en">Logic meets <em>a little imagination.</em></span><span data-lang-block="fa">منطق در کنار <em>کمی تخیل.</em></span></h2>
+        <p class="lead" data-lang-block="en">I'm a Computer Science student at Ferdowsi University of Mashhad, drawn to the intersection of analytical thinking and visual creativity.</p>
+        <p class="lead" data-lang-block="fa">دانشجوی کارشناسی علوم کامپیوتر دانشگاه فردوسی مشهد هستم؛ به نقطه تلاقی تفکر تحلیلی و خلاقیت بصری علاقه‌مندم.</p>
+        <p data-lang-block="en">From untangling an algorithm to shaping a digital experience, I enjoy understanding how things work — and imagining how they could work better. Beyond code, I design visuals for small businesses, write AI prompts, and teach high-school math and physics.</p>
+        <p data-lang-block="fa">از حل یک الگوریتم تا طراحی یک تجربه دیجیتال، دوست دارم بفهمم چیزها چطور کار می‌کنند و تصور کنم چطور می‌توانند بهتر کار کنند. فراتر از کد، برای کسب‌وکارهای کوچک محتوای بصری طراحی می‌کنم، پرامپت هوش مصنوعی می‌نویسم و ریاضی و فیزیک دبیرستان تدریس می‌کنم.</p>
+        <div class="about-facts">
+          <div>
+            <span class="eyebrow"><span data-lang-block="en">EDUCATION</span><span data-lang-block="fa">تحصیلات</span></span>
+            <strong>Ferdowsi University of Mashhad</strong>
+            <span class="sub"><span data-lang-block="en">Computer Science</span><span data-lang-block="fa">علوم کامپیوتر</span></span>
+          </div>
+          <div>
+            <span class="eyebrow"><span data-lang-block="en">CURRENT FOCUS</span><span data-lang-block="fa">تمرکز فعلی</span></span>
+            <strong><span data-lang-block="en">Development &amp; creative technology</span><span data-lang-block="fa">توسعه و فناوری خلاق</span></strong>
+            <span class="sub"><span data-lang-block="en">Ongoing</span><span data-lang-block="fa">در حال انجام</span></span>
           </div>
         </div>
       </div>
@@ -265,39 +265,36 @@
   <!-- SKILLS -->
   <section id="skills">
     <div class="container">
-      <div class="section-head reveal">
-        <div class="eyebrow"><span data-lang-block="en">03 · MY GROWING TOOLKIT</span><span data-lang-block="fa">۰۳ · جعبه‌ابزار رو به رشد</span></div>
-        <h2><span data-lang-block="en">Ideas, meet <em>possibilities.</em></span><span data-lang-block="fa">ایده‌ها، در کنار <em>امکانات.</em></span></h2>
-        <p class="lede" data-lang-block="en">Technologies I work with, tools I explore, and subjects that keep me curious.</p>
-        <p class="lede" data-lang-block="fa">فناوری‌هایی که با آن‌ها کار می‌کنم، ابزارهایی که کشف می‌کنم و موضوعاتی که کنجکاوی‌ام را زنده نگه می‌دارند.</p>
+      <div class="section-heading reveal">
+        <div>
+          <div class="eyebrow"><span class="num">03</span> / <span data-lang-block="en">MY GROWING TOOLKIT</span><span data-lang-block="fa">جعبه‌ابزار رو به رشد</span></div>
+          <h2><span data-lang-block="en">Ideas, meet <em>possibilities.</em></span><span data-lang-block="fa">ایده‌ها، در کنار <em>امکانات.</em></span></h2>
+        </div>
+        <p><span data-lang-block="en">Technologies I work with, tools I explore, and subjects that keep me curious.</span><span data-lang-block="fa">فناوری‌هایی که با آن‌ها کار می‌کنم و موضوعاتی که کنجکاوی‌ام را زنده نگه می‌دارند.</span></p>
       </div>
-
-      <div class="skills-grid reveal">
-        <div class="skill-group">
+      <div class="skills-grid">
+        <div class="skill-group reveal">
           <span class="num">01</span>
           <h3 data-lang-block="en">Programming</h3><h3 data-lang-block="fa">برنامه‌نویسی</h3>
           <ul><li>C / C++</li><li>Python</li><li>Java</li><li>JavaScript</li></ul>
         </div>
-        <div class="skill-group">
+        <div class="skill-group reveal">
           <span class="num">02</span>
           <h3 data-lang-block="en">Web &amp; CMS</h3><h3 data-lang-block="fa">وب و سیستم مدیریت محتوا</h3>
           <ul><li>HTML / CSS</li><li>WordPress</li><li>Elementor</li><li>WooCommerce</li></ul>
         </div>
-        <div class="skill-group">
+        <div class="skill-group reveal">
           <span class="num">03</span>
           <h3 data-lang-block="en">Tools &amp; Workflow</h3><h3 data-lang-block="fa">ابزار و روند کار</h3>
           <ul><li>Git / GitHub</li><li>LaTeX</li><li>Excel / PowerPoint</li><li>Linux</li></ul>
         </div>
-        <div class="skill-group">
+        <div class="skill-group reveal">
           <span class="num">04</span>
           <h3 data-lang-block="en">Beyond the Code</h3><h3 data-lang-block="fa">فراتر از کد</h3>
           <ul>
-            <li data-lang-block="en">AI prompt engineering (image &amp; video)</li>
-            <li data-lang-block="fa">مهندسی پرامپت (تصویر و ویدیو)</li>
-            <li data-lang-block="en">UI / UX design</li>
-            <li data-lang-block="fa">طراحی UI / UX</li>
-            <li data-lang-block="en">Mathematics teaching</li>
-            <li data-lang-block="fa">تدریس ریاضیات</li>
+            <li data-lang-block="en">AI prompt engineering</li><li data-lang-block="fa">مهندسی پرامپت</li>
+            <li data-lang-block="en">UI / UX design</li><li data-lang-block="fa">طراحی UI / UX</li>
+            <li data-lang-block="en">Mathematics teaching</li><li data-lang-block="fa">تدریس ریاضیات</li>
           </ul>
         </div>
       </div>
@@ -305,46 +302,43 @@
   </section>
 
   <!-- EXPERIENCE -->
-  <section id="experience">
-    <div class="container">
-      <div class="section-head reveal">
-        <div class="eyebrow"><span data-lang-block="en">04 · LEARNING BY DOING</span><span data-lang-block="fa">۰۴ · یادگیری با عمل</span></div>
-        <h2><span data-lang-block="en">The journey <em>so far.</em></span><span data-lang-block="fa">مسیری که <em>تا اینجا طی شده.</em></span></h2>
+  <section id="experience" class="experience-section">
+    <div class="container experience-grid">
+      <div class="experience-heading reveal">
+        <span class="eyebrow"><span class="num">04</span> / <span data-lang-block="en">LEARNING BY DOING</span><span data-lang-block="fa">یادگیری با عمل</span></span>
+        <h2><span data-lang-block="en">The journey <em>so far.</em></span><span data-lang-block="fa">مسیری <em>که طی شده.</em></span></h2>
       </div>
-
-      <div class="timeline reveal">
-        <div class="tl-item">
-          <span class="tl-index">01</span>
-          <div class="tl-body">
-            <h3 data-lang-block="en">Fintech &amp; Optimization Lab Internship</h3>
-            <h3 data-lang-block="fa">کارآموزی آزمایشگاه فناوری‌های مالی و بهینه‌سازی</h3>
-            <p class="tl-org" data-lang-block="en">Faculty of Mathematics, Ferdowsi University of Mashhad</p>
-            <p class="tl-org" data-lang-block="fa">دانشکده ریاضی، دانشگاه فردوسی مشهد</p>
-            <p data-lang-block="en">Teamed on a university research project — BPMN business-process design, form &amp; UI design, mock-data display pages, and documentation.</p>
-            <p data-lang-block="fa">مشارکت در یک پروژه تیمی دانشگاهی — طراحی فرایند کسب‌وکار با BPMN، طراحی فرم و رابط کاربری، صفحات نمایش با داده آزمایشی و مستندسازی.</p>
-          </div>
+      <div class="timeline">
+        <div class="timeline-entry reveal">
+          <span class="timeline-dot"></span>
+          <span class="eyebrow">01</span>
+          <h3 data-lang-block="en">Fintech &amp; Optimization Lab Internship</h3>
+          <h3 data-lang-block="fa">کارآموزی آزمایشگاه فناوری‌های مالی و بهینه‌سازی</h3>
+          <span class="timeline-org" data-lang-block="en">Faculty of Mathematics, Ferdowsi University of Mashhad</span>
+          <span class="timeline-org" data-lang-block="fa">دانشکده ریاضی، دانشگاه فردوسی مشهد</span>
+          <p data-lang-block="en">Teamed on a university research project — BPMN business-process design, form &amp; UI design, mock-data display pages, and documentation.</p>
+          <p data-lang-block="fa">مشارکت در پروژه تیمی دانشگاهی — طراحی فرایند کسب‌وکار با BPMN، طراحی فرم و رابط کاربری، صفحات نمایش و مستندسازی.</p>
         </div>
-        <div class="tl-item">
-          <span class="tl-index">02</span>
-          <div class="tl-body">
-            <h3 data-lang-block="en">Teaching Assistant &amp; Educational Content</h3>
-            <h3 data-lang-block="fa">دستیار آموزشی و تولید محتوای آموزشی</h3>
-            <p class="tl-org">Ferdowsi University of Mashhad</p>
-            <p data-lang-block="en">Led one of the TA teams for Fundamentals of Programming, supporting first-year CS students through examples and practical exercises — and developed interactive notebooks and technical documentation for the course.</p>
-            <p data-lang-block="fa">سرگروه یکی از تیم‌های دستیار آموزشی درس مبانی کامپیوتر و کارگاه، راهنمایی دانشجویان ورودی جدید با مثال و تمرین عملی — همراه با تهیه نوت‌بوک‌های تعاملی و مستندات فنی برای درس.</p>
-            <a class="project-link" href="https://anasori-dorsa.github.io/teeest/" target="_blank" rel="noopener">
-              <span data-lang-block="en">View repository ←</span><span data-lang-block="fa">مشاهده ریپازیتوری ←</span>
-            </a>
-          </div>
+        <div class="timeline-entry reveal">
+          <span class="timeline-dot"></span>
+          <span class="eyebrow">02</span>
+          <h3 data-lang-block="en">Teaching Assistant &amp; Educational Content</h3>
+          <h3 data-lang-block="fa">دستیار آموزشی و تولید محتوای آموزشی</h3>
+          <span class="timeline-org">Ferdowsi University of Mashhad</span>
+          <p data-lang-block="en">Led one of the TA teams for Fundamentals of Programming, supporting first-year CS students — and developed interactive notebooks and documentation for the course.</p>
+          <p data-lang-block="fa">سرگروه یکی از تیم‌های دستیار آموزشی مبانی کامپیوتر، راهنمایی دانشجویان ورودی جدید — همراه با تهیه نوت‌بوک‌های تعاملی و مستندات درس.</p>
+          <a class="project-link" href="https://github.com/Anasori-Dorsa/teeest" target="_blank" rel="noopener">
+            <span data-lang-block="en">View repository</span><span data-lang-block="fa">مشاهده ریپازیتوری</span>
+            <svg class="arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M7 7h10v10"/></svg>
+          </a>
         </div>
-        <div class="tl-item">
-          <span class="tl-index">03</span>
-          <div class="tl-body">
-            <h3 data-lang-block="en">FCPC Programming Contest</h3>
-            <h3 data-lang-block="fa">مسابقه برنامه‌نویسی FCPC</h3>
-            <p data-lang-block="en">Competed as part of a team in the FCPC programming contest, gaining first team-competition experience.</p>
-            <p data-lang-block="fa">مشارکت گروهی در مسابقه برنامه‌نویسی FCPC، اولین تجربه در مسابقات تیمی برنامه‌نویسی.</p>
-          </div>
+        <div class="timeline-entry reveal">
+          <span class="timeline-dot"></span>
+          <span class="eyebrow">03</span>
+          <h3 data-lang-block="en">FCPC Programming Contest</h3>
+          <h3 data-lang-block="fa">مسابقه برنامه‌نویسی FCPC</h3>
+          <p data-lang-block="en">Competed as part of a team in the FCPC programming contest, gaining first team-competition experience.</p>
+          <p data-lang-block="fa">مشارکت گروهی در مسابقه برنامه‌نویسی FCPC، اولین تجربه در مسابقات تیمی.</p>
         </div>
       </div>
     </div>
@@ -353,22 +347,21 @@
   <!-- ACHIEVEMENTS -->
   <section id="achievements">
     <div class="container">
-      <div class="section-head reveal">
-        <div class="eyebrow"><span data-lang-block="en">05 · RECOGNITION</span><span data-lang-block="fa">۰۵ · افتخارات</span></div>
-        <h2><span data-lang-block="en">Moments worth <em>remembering.</em></span><span data-lang-block="fa">لحظاتی که <em>ارزش یادآوری دارند.</em></span></h2>
-        <p class="lede" data-lang-block="en">Certificates of appreciation for top class rank, grades 10 and 12.</p>
-        <p class="lede" data-lang-block="fa">لوح‌های تقدیر برای کسب رتبه اول کلاس، پایه‌های دهم و دوازدهم.</p>
+      <div class="section-heading reveal">
+        <div>
+          <div class="eyebrow"><span class="num">05</span> / <span data-lang-block="en">RECOGNITION</span><span data-lang-block="fa">افتخارات</span></div>
+          <h2><span data-lang-block="en">Moments worth <em>remembering.</em></span><span data-lang-block="fa">لحظاتی <em>به‌یادماندنی.</em></span></h2>
+        </div>
+        <p><span data-lang-block="en">Certificates of appreciation for top class rank, grades 10 and 12.</span><span data-lang-block="fa">لوح‌های تقدیر برای کسب رتبه اول کلاس، پایه‌های دهم و دوازدهم.</span></p>
       </div>
       <div class="cert-grid reveal">
         <figure class="cert-card">
           <img src="assets/images/certificates/loh1.jpg" alt="Certificate of appreciation, grade 10">
-          <figcaption class="cert-caption" data-lang-block="en">First rank in class — Grade 10</figcaption>
-          <figcaption class="cert-caption" data-lang-block="fa">کسب رتبه اول کلاس — پایه دهم</figcaption>
+          <figcaption class="cert-caption"><span data-lang-block="en">First rank in class — Grade 10</span><span data-lang-block="fa">کسب رتبه اول کلاس — پایه دهم</span></figcaption>
         </figure>
         <figure class="cert-card">
           <img src="assets/images/certificates/loh2.jpg" alt="Certificate of appreciation, grade 12">
-          <figcaption class="cert-caption" data-lang-block="en">First rank in class — Grade 12</figcaption>
-          <figcaption class="cert-caption" data-lang-block="fa">کسب رتبه اول کلاس — پایه دوازدهم</figcaption>
+          <figcaption class="cert-caption"><span data-lang-block="en">First rank in class — Grade 12</span><span data-lang-block="fa">کسب رتبه اول کلاس — پایه دوازدهم</span></figcaption>
         </figure>
       </div>
     </div>
@@ -376,42 +369,57 @@
 
   <!-- CONTACT -->
   <section id="contact">
-    <div class="container contact-wrap">
-      <div class="reveal">
-        <div class="eyebrow"><span data-lang-block="en">06 · GOOD THINGS START WITH A CONVERSATION</span><span data-lang-block="fa">۰۶ · شروع خوب از یک گفت‌وگو</span></div>
+    <div class="container">
+      <span class="eyebrow"><span class="num">06</span> / <span data-lang-block="en">GOOD THINGS START WITH A CONVERSATION</span><span data-lang-block="fa">شروع خوب از یک گفت‌وگو</span></span>
+      <div class="contact-heading reveal">
         <h2><span data-lang-block="en">Have an idea? <em>Let's make it real.</em></span><span data-lang-block="fa">ایده‌ای دارید؟ <em>بیاید عملی‌اش کنیم.</em></span></h2>
-        <p class="lede" data-lang-block="en">A project, a collaboration, or simply a shared curiosity — I'd love to connect.</p>
-        <p class="lede" data-lang-block="fa">یک پروژه، یک همکاری، یا صرفاً کنجکاوی مشترک — خوشحال می‌شوم در ارتباط باشیم.</p>
-        <a href="https://github.com/Anasori-Dorsa" target="_blank" rel="noopener" class="btn btn-primary">
-          <span data-lang-block="en">Find me on GitHub</span><span data-lang-block="fa">در گیت‌هاب ببینید</span>
+        <a href="https://github.com/Anasori-Dorsa" target="_blank" rel="noopener" class="contact-orbit" aria-label="GitHub">
+          <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M7 7h10v10"/></svg>
         </a>
       </div>
-      <ul class="contact-list reveal">
-        <li><span class="c-label">GITHUB</span><a class="c-value" href="https://github.com/Anasori-Dorsa" target="_blank" rel="noopener">Anasori-Dorsa</a></li>
-        <li><span class="c-label">EMAIL</span><a class="c-value" href="mailto:anasori4444@gmail.com">anasori4444@gmail.com</a></li>
-        <li><span class="c-label">LINKEDIN</span><span class="c-value muted" data-lang-block="en">Not provided yet</span><span class="c-value muted" data-lang-block="fa">هنوز ثبت نشده</span></li>
-      </ul>
+      <div class="contact-bottom reveal">
+        <p data-lang-block="en">A project, a collaboration, or simply a shared curiosity — I'd love to connect.</p>
+        <p data-lang-block="fa">یک پروژه، یک همکاری، یا صرفاً کنجکاوی مشترک — خوشحال می‌شوم در ارتباط باشیم.</p>
+        <a href="https://github.com/Anasori-Dorsa" target="_blank" rel="noopener" class="btn btn-ghost">
+          <span data-lang-block="en">Find me on GitHub</span><span data-lang-block="fa">در گیت‌هاب ببینید</span>
+          <svg class="arrow" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M7 7h10v10"/></svg>
+        </a>
+      </div>
+      <div class="contact-links reveal">
+        <a href="https://github.com/Anasori-Dorsa" target="_blank" rel="noopener">GitHub <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
+        <span>Email<small>anasori4444@gmail.com</small></span>
+        <span>LinkedIn<small><span data-lang-block="en">Not provided yet</span><span data-lang-block="fa">هنوز ثبت نشده</span></small></span>
+      </div>
     </div>
   </section>
 
 </main>
 
 <footer class="site-footer">
-  <div class="container">
-    <span class="foot-logo logo-swap">
-      <img class="navy" src="assets/images/logo-navy.png" alt="">
-      <img class="gold" src="assets/images/logo-gold.png" alt="">
-    </span>
-    <p data-lang-block="en">A curious mind. A work in progress.</p>
-    <p data-lang-block="fa">ذهنی کنجکاو. کاری در حال تکامل.</p>
+  <div class="container footer-top">
+    <div>
+      <a href="#home" class="brand">
+        <span class="logo-swap">
+          <img class="navy" src="assets/images/logo-navy.png" alt="Dorsa Anasori">
+          <img class="gold" src="assets/images/logo-gold.png" alt="Dorsa Anasori">
+        </span>
+      </a>
+      <p data-lang-block="en">A curious mind. A work in progress.</p>
+      <p data-lang-block="fa">ذهنی کنجکاو. کاری در حال تکامل.</p>
+    </div>
     <nav>
-      <ul>
-        <li><a href="#about"><span data-lang-block="en">About</span><span data-lang-block="fa">درباره من</span></a></li>
-        <li><a href="#projects"><span data-lang-block="en">Projects</span><span data-lang-block="fa">پروژه‌ها</span></a></li>
-        <li><a href="#contact"><span data-lang-block="en">Contact</span><span data-lang-block="fa">تماس</span></a></li>
-      </ul>
+      <a href="#about"><span data-lang-block="en">About</span><span data-lang-block="fa">درباره من</span></a>
+      <a href="#projects"><span data-lang-block="en">Projects</span><span data-lang-block="fa">پروژه‌ها</span></a>
+      <a href="#contact"><span data-lang-block="en">Contact</span><span data-lang-block="fa">تماس</span></a>
     </nav>
-    <p class="fine">© 2026 Dorsa Anasori · <span data-lang-block="en">Designed with intention.</span><span data-lang-block="fa">طراحی‌شده با دقت.</span></p>
+    <a href="#home" class="back-top">
+      <span data-lang-block="en">Back to top</span><span data-lang-block="fa">بازگشت به بالا</span>
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+    </a>
+  </div>
+  <div class="container footer-bottom">
+    <span>© 2026 Dorsa Anasori</span>
+    <span><span data-lang-block="en">Designed with intention.</span><span data-lang-block="fa">طراحی‌شده با دقت.</span></span>
   </div>
 </footer>
 

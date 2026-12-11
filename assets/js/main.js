@@ -1,19 +1,16 @@
 (function () {
   "use strict";
 
+  var root = document.documentElement;
   var header = document.querySelector(".site-header");
-  var headerLogo = document.querySelector(".brand .logo-swap");
 
-  // ---- Header background on scroll + logo spins with scroll position ----
+  // ---- Header background on scroll ----
   function onScroll() {
     var y = window.scrollY || window.pageYOffset;
-    if (y > 40) {
+    if (y > 20) {
       header.classList.add("scrolled");
     } else {
       header.classList.remove("scrolled");
-    }
-    if (headerLogo) {
-      headerLogo.style.transform = "rotate(" + (y * 0.35) % 360 + "deg)";
     }
   }
   window.addEventListener("scroll", onScroll, { passive: true });
@@ -31,7 +28,7 @@
           }
         });
       },
-      { threshold: 0.15 }
+      { threshold: 0.1 }
     );
     revealEls.forEach(function (el) {
       io.observe(el);
@@ -58,18 +55,18 @@
 
   // ---- Language toggle (EN / FA) ----
   var langToggle = document.querySelector(".lang-toggle");
-  var root = document.documentElement;
+  var enLabel = document.querySelector(".lang-toggle .en-label");
+  var faLabel = document.querySelector(".lang-toggle .fa-label");
 
   function setLang(lang) {
     root.setAttribute("lang", lang);
     root.setAttribute("dir", lang === "fa" ? "rtl" : "ltr");
-    document
-      .querySelectorAll("[data-lang-block]")
-      .forEach(function (el) {
-        el.classList.toggle("is-active", el.getAttribute("data-lang-block") === lang);
-      });
-    if (langToggle) {
-      langToggle.textContent = lang === "fa" ? "EN" : "فارسی";
+    document.querySelectorAll("[data-lang-block]").forEach(function (el) {
+      el.classList.toggle("is-active", el.getAttribute("data-lang-block") === lang);
+    });
+    if (enLabel && faLabel) {
+      enLabel.classList.toggle("active-lang", lang === "en");
+      faLabel.classList.toggle("active-lang", lang === "fa");
     }
     try {
       localStorage.setItem("dorsa-lang", lang);
