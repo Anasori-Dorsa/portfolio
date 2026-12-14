@@ -87,7 +87,7 @@
 }
 
 *,*::before,*::after{box-sizing:border-box;}
-html{scroll-behavior:smooth;scroll-padding-top:105px;}
+html{scroll-behavior:smooth;scroll-padding-top:105px;overflow-x:hidden;width:100%;}
 body{
   margin:0;background:var(--background);color:var(--foreground);
   font-family:var(--font-sans);font-size:15px;line-height:1.6;
@@ -130,8 +130,8 @@ section{position:relative;padding-block:100px;background:var(--background);color
 :root[data-theme="light"] .logo-swap .navy{opacity:1;}
 
 /* ====== Orbital mark: decorative rings rotate slowly, logo stays fixed ====== */
-.orbital-mark{position:relative;width:440px;height:440px;direction:ltr;display:flex;align-items:center;justify-content:center;}
-.orbital-mark.compact{width:360px;height:360px;}
+.orbital-mark{position:relative;width:min(440px,78vw);height:min(440px,78vw);direction:ltr;display:flex;align-items:center;justify-content:center;}
+.orbital-mark.compact{width:min(360px,70vw);height:min(360px,70vw);}
 .orbit-ring-group{position:absolute;inset:0;animation:ringSpin 50s linear infinite;}
 @keyframes ringSpin{from{transform:rotate(0deg);}to{transform:rotate(360deg);}}
 .orbit{position:absolute;border:1px solid var(--art-line);border-radius:50%;inset:22px;}
@@ -171,7 +171,21 @@ section{position:relative;padding-block:100px;background:var(--background);color
 :root[data-theme="light"] .theme-toggle .icon-sun{display:block;}
 :root[data-theme="light"] .theme-toggle .icon-moon{display:none;}
 .nav-toggle{display:none;background:none;border:0;color:var(--foreground);font-size:1.3rem;cursor:pointer;}
-@media (max-width:860px){ .main-nav ul{display:none;} .nav-toggle{display:block;} }
+@media (max-width:860px){
+  .main-nav ul{display:none;}
+  .nav-toggle{display:block;}
+  .main-nav ul.open-mobile{
+    display:flex;flex-direction:column;gap:0;
+    position:absolute;top:100%;inset-inline:0;
+    background:var(--header-background);backdrop-filter:blur(16px);
+    border-top:1px solid var(--border);border-bottom:1px solid var(--border);
+    padding:6px 6.3%;
+  }
+  .main-nav ul.open-mobile li{border-top:1px solid var(--border);}
+  .main-nav ul.open-mobile li:first-child{border-top:0;}
+  .main-nav ul.open-mobile a{display:block;padding-block:14px;font-size:13px;}
+  .main-nav{position:relative;}
+}
 
 /* ====== Hero ====== */
 .hero{padding-top:150px;overflow:visible;min-height:auto;display:block;}
@@ -337,3 +351,36 @@ section{position:relative;padding-block:100px;background:var(--background);color
 [data-lang-block].is-active{display:block;}
 span[data-lang-block].is-active{display:inline;}
 li[data-lang-block].is-active{display:flex;}
+
+/* ====== Mobile fixes ====== */
+@media (max-width:760px){
+  .container{padding-inline:7%;}
+  .header-inner{padding-inline:7%;}
+  .brand .logo-swap{width:64px;height:64px;}
+  .header-controls{gap:3px;}
+  .control-divider{margin-inline:3px;}
+
+  .hero{padding-top:118px;}
+  .hero-composition{grid-template-columns:1fr;padding-block:30px 34px;gap:34px;}
+  .hero-art{order:-1;}
+  .hero-meta{flex-wrap:wrap;gap:10px;}
+  .hero-cta{gap:18px;}
+  .hero-bottom{flex-direction:column;align-items:flex-start;gap:10px;padding-block:18px 10px;}
+
+  .section-heading{display:block;}
+  .section-heading > p{margin-top:12px;max-width:none;}
+
+  .about-grid,.experience-grid{display:flex;flex-direction:column;}
+  .about-facts{grid-template-columns:1fr;}
+  .skills-grid{grid-template-columns:1fr 1fr;gap:20px;}
+
+  .contact-heading{flex-direction:column;align-items:flex-start;gap:16px;}
+  .contact-orbit{width:64px;height:64px;}
+  .contact-orbit svg{width:26px;height:26px;}
+  .contact-bottom{flex-direction:column;align-items:flex-start;}
+  .contact-links{flex-direction:column;gap:20px;}
+
+  .footer-top{flex-direction:column;align-items:flex-start;gap:22px;}
+  .footer-top .logo-swap{width:90px;height:90px;}
+  .footer-bottom{flex-direction:column;align-items:flex-start;gap:8px;}
+}
