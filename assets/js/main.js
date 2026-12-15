@@ -96,7 +96,7 @@
     } catch (e) {}
   }
 
-  var savedTheme = "dark";
+  var savedTheme = "light";
   try {
     savedTheme = localStorage.getItem("dorsa-theme") || "dark";
   } catch (e) {}
