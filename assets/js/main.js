@@ -108,4 +108,63 @@
       setTheme(current === "light" ? "dark" : "light");
     });
   }
+
+  // ---- Background music (default on; user can mute) ----
+  var music = document.getElementById("bg-music");
+  var musicToggle = document.querySelector(".music-toggle");
+
+  if (music && musicToggle) {
+    var wantsMusic = true;
+    try {
+      var saved = localStorage.getItem("dorsa-music");
+      wantsMusic = saved === null ? true : saved === "on";
+    } catch (e) {}
+
+    function reflectMusicButton() {
+      musicToggle.classList.toggle("is-muted", music.paused || music.muted);
+    }
+
+    function tryPlay() {
+      if (!wantsMusic) {
+        reflectMusicButton();
+        return;
+      }
+      var p = music.play();
+      if (p && p.catch) {
+        p.catch(function () {
+          // Autoplay blocked by the browser — start on the first user interaction instead.
+          var startOnce = function () {
+            if (wantsMusic) {
+              music.play().catch(function () {});
+            }
+            reflectMusicButton();
+            document.removeEventListener("click", startOnce);
+            document.removeEventListener("keydown", startOnce);
+            document.removeEventListener("touchstart", startOnce);
+          };
+          document.addEventListener("click", startOnce, { once: true });
+          document.addEventListener("keydown", startOnce, { once: true });
+          document.addEventListener("touchstart", startOnce, { once: true });
+          reflectMusicButton();
+        });
+      }
+      reflectMusicButton();
+    }
+
+    tryPlay();
+
+    musicToggle.addEventListener("click", function () {
+      if (music.paused) {
+        wantsMusic = true;
+        music.play().catch(function () {});
+      } else {
+        wantsMusic = false;
+        music.pause();
+      }
+      try {
+        localStorage.setItem("dorsa-music", wantsMusic ? "on" : "off");
+      } catch (e) {}
+      reflectMusicButton();
+    });
+  }
 })();

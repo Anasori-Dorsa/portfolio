@@ -164,6 +164,11 @@ section{position:relative;padding-block:100px;background:var(--background);color
 .lang-toggle .fa-label{font-family:var(--font-persian);font-size:12px;}
 .lang-toggle .active-lang{color:var(--foreground);}
 .control-divider{height:16px;width:1px;background:var(--border);margin-inline:6px;}
+.music-toggle{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;border:0;background:transparent;color:var(--muted-foreground);cursor:pointer;transition:color .25s ease,transform .3s ease;}
+.music-toggle:hover{color:var(--primary);}
+.music-toggle .icon-sound-off{display:none;}
+.music-toggle.is-muted .icon-sound-on{display:none;}
+.music-toggle.is-muted .icon-sound-off{display:block;}
 .theme-toggle{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;border:0;background:transparent;color:var(--muted-foreground);cursor:pointer;transition:color .25s ease,transform .3s ease;}
 .theme-toggle:hover{color:var(--primary);transform:rotate(25deg);}
 .theme-toggle .icon-sun{display:none;}
