@@ -171,10 +171,10 @@ section{position:relative;padding-block:100px;background:var(--background);color
 .music-toggle.is-muted .icon-sound-off{display:block;}
 .theme-toggle{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;border:0;background:transparent;color:var(--muted-foreground);cursor:pointer;transition:color .25s ease,transform .3s ease;}
 .theme-toggle:hover{color:var(--primary);transform:rotate(25deg);}
-.theme-toggle .icon-sun{display:none;}
-.theme-toggle .icon-moon{display:block;}
-:root[data-theme="light"] .theme-toggle .icon-sun{display:block;}
-:root[data-theme="light"] .theme-toggle .icon-moon{display:none;}
+.theme-toggle .icon-sun{display:block;}
+.theme-toggle .icon-moon{display:none;}
+:root[data-theme="light"] .theme-toggle .icon-sun{display:none;}
+:root[data-theme="light"] .theme-toggle .icon-moon{display:block;}
 .nav-toggle{display:none;background:none;border:0;color:var(--foreground);font-size:1.3rem;cursor:pointer;}
 @media (max-width:860px){
   .main-nav ul{display:none;}
